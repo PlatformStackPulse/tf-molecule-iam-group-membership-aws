@@ -25,7 +25,7 @@ managed policies — composed from tf-label-labelled atom modules.
 
 ```hcl
 module "developers" {
-  source = "git::https://github.com/PlatformStackPulse/tf-molecule-iam-group-membership-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-molecule-iam-group-membership-aws.git?ref=v1.1.1"
 
   namespace   = "psp"
   environment = "prod"
@@ -55,9 +55,9 @@ No providers.
 
 | Name | Source | Version |
 |------|--------|---------|
-| <a name="module_group"></a> [group](#module\_group) | git::https://github.com/PlatformStackPulse/tf-atom-iam-group-aws.git | f1fe9ff624f88849e444a5eeec742fcdf1db0aae |
-| <a name="module_membership"></a> [membership](#module\_membership) | git::https://github.com/PlatformStackPulse/tf-atom-iam-group-membership-aws.git | 6e75789fbc02bb8c143b2d41a9e0a9f58e3125cf |
-| <a name="module_policy_attachment"></a> [policy\_attachment](#module\_policy\_attachment) | git::https://github.com/PlatformStackPulse/tf-atom-iam-group-policy-attachment-aws.git | f7a7e022bc1ea05d0c6199b8234e3e44654597e2 |
+| <a name="module_group"></a> [group](#module\_group) | git::https://github.com/PlatformStackPulse/tf-atom-iam-group-aws.git | v1.1.0 |
+| <a name="module_membership"></a> [membership](#module\_membership) | git::https://github.com/PlatformStackPulse/tf-atom-iam-group-membership-aws.git | v1.1.0 |
+| <a name="module_policy_attachment"></a> [policy\_attachment](#module\_policy\_attachment) | git::https://github.com/PlatformStackPulse/tf-atom-iam-group-policy-attachment-aws.git | v1.1.0 |
 | <a name="module_this"></a> [this](#module\_this) | git::https://github.com/PlatformStackPulse/tf-label.git | v1.0.0 |
 
 ### Resources
